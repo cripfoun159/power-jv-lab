@@ -3,12 +3,18 @@
     {
       "categorie": "ordi",
       "nom": "APPLE IIe",
-      "description": "Périphériques : Joystick. lecteur de disquette  interfa lecteur disquette extension imprimante "
+      "description": "Périphériques : Joystick. lecteur de disquette  interfa lecteur disquette extension imprimante ",
+      "images": [
+        "image/IMG_2108.webp"
+      ]
     },
     {
       "categorie": "ordi",
       "nom": "APPLE II EUROPLUS",
-      "description": "Périphériques & Extensions : Diverses cartes d'extension mémoire et vidéo, carte UHF SECAM composite, 2 lecteurs de disquettes."
+      "description": "Périphériques & Extensions : Diverses cartes d'extension mémoire et vidéo, carte UHF SECAM composite, 2 lecteurs de disquettes.",
+      "images": [
+        "image/BB75900B-B8DC-4C57-A3B9-AB6F11513690.webp"
+      ]
     },
     {
       "categorie": "ordi",
@@ -18,7 +24,14 @@
     {
       "categorie": "ordi",
       "nom": "APPLE POWERBOOK 140",
-      "description": "Accessoires : Sacoche de transport, lecteur de disquettes externe 3.5\"."
+      "description": "Accessoires : Sacoche de transport, lecteur de disquettes externe 3.5\".",
+      "images": [
+        "image/IMG_0236.webp",
+        "image/IMG_0517.webp",
+        "image/IMG_0519.webp",
+        "image/IMG_0518.webp",
+        "image/IMG_0545.webp"
+      ]
     },
     {
       "categorie": "ordi",
@@ -28,14 +41,21 @@
     {
       "categorie": "ordi",
       "nom": "COMMODORE AMIGA 500",
-      "description": "Extensions : Extension mémoire."
+      "description": "Extensions : Extension mémoire.",
+      "images": [
+        "image/IMG_5351.webp"
+      ]
     },
     {
       "categorie": "ordi",
       "nom": "THOMSON MO5 prototype",
       "description": "Périphériques & Extensions : Lecteur K7 MO5, extension mémoire 64K, extension musique et jeux, extension RS232, extension incrustation vidéo.",
       "images": [
-        "image/IMG_0110.webp"
+        "image/IMG_0110.webp",
+        "image/IMG_0111.webp",
+        "image/IMG_0110(1).webp",
+        "image/IMG_0114.webp",
+        "image/IMG_0112.webp"
       ]
     },
     {
@@ -49,12 +69,19 @@
     {
       "categorie": "ordi",
       "nom": "THOMSON TO7",
-      "description": "Périphériques & Extensions : Lecteur K7 TO7, extension mémoire 16K, extension musique et jeux, extension RS232, extension incrustation vidéo."
+      "description": "Périphériques & Extensions : Lecteur K7 TO7, extension mémoire 16K, extension musique et jeux, extension RS232, extension incrustation vidéo.",
+      "images": [
+        "image/IMG_6814.webp",
+        "image/IMG_6815.webp"
+      ]
     },
     {
       "categorie": "ordi",
       "nom": "THOMSON TO7/70 (mecanique)",
-      "description": "Périphériques & Extensions : Lecteur K7 TO7, extensions musique et jeux, RS232 et incrustation vidéo."
+      "description": "Périphériques & Extensions : Lecteur K7 TO7, extensions musique et jeux, RS232 et incrustation vidéo.",
+      "images": [
+        "image/IMG_2324.webp"
+      ]
     },
     {
       "categorie": "ordi",
@@ -84,7 +111,10 @@
     {
       "categorie": "ordi",
       "nom": "MICRONIQUE VICTOR 2HR",
-      "description": "Périphériques : Magnétophone intégré, joystick officiel."
+      "description": "Périphériques : Magnétophone intégré, joystick officiel.",
+      "images": [
+        "image/IMG_0562.webp"
+      ]
     },
     {
       "categorie": "ordi",
@@ -97,7 +127,11 @@
     {
       "categorie": "ordi",
       "nom": "ORIC ATMOS",
-      "description": "Configuration : Unité centrale à clavier mécanique."
+      "description": "Configuration : Unité centrale à clavier mécanique.",
+      "images": [
+        "image/IMG_5717.webp",
+        "image/IMG_5718.webp"
+      ]
     },
     {
       "categorie": "ordi",
@@ -107,7 +141,11 @@
     {
       "categorie": "ordi",
       "nom": "AMSTRAD CPC 464 (TOUCHES HAUTES)",
-      "description": "Périphériques : Moniteurs monochrome et couleur, tuner TV, adaptateur MP3, lecteur de disquettes DD1, joystick officiel."
+      "description": "Périphériques : Moniteurs monochrome et couleur, tuner TV, adaptateur MP3, lecteur de disquettes DD1, joystick officiel.",
+      "images": [
+        "image/IMG_0710.webp",
+        "image/IMG_0709.webp"
+      ]
     },
     {
       "categorie": "ordi",
@@ -146,12 +184,22 @@
     {
       "categorie": "ordi",
       "nom": "SINCLAIR ZX SPECTRUM +2",
-      "description": "Périphériques : Magnétophone Datacorder intégré, joystick officiel +2."
+      "description": "Périphériques : Magnétophone Datacorder intégré, joystick officiel +2.",
+      "images": [
+        "image/IMG_3172.webp",
+        "image/IMG_3173.webp"
+      ]
     },
     {
       "categorie": "ordi",
       "nom": "SINCLAIR QL",
-      "description": "Configuration : Unité centrale avec lecteurs Microdrive."
+      "description": "Configuration : Unité centrale avec lecteurs Microdrive.",
+      "images": [
+        "image/IMG_0727.webp",
+        "image/IMG_0730.webp",
+        "image/IMG_0731.webp",
+        "image/IMG_0755.webp"
+      ]
     },
     {
       "categorie": "ordi",
@@ -171,12 +219,19 @@
     {
       "categorie": "ordi",
       "nom": "COMMODORE 128 (C128)",
-      "description": "Périphériques : Lecteur de disquettes, lecteur K7."
+      "description": "Périphériques : Lecteur de disquettes, lecteur K7.",
+      "images": [
+        "image/IMG_2107.webp"
+      ]
     },
     {
       "categorie": "ordi",
       "nom": "EXELVISION EXL 100",
-      "description": "Périphériques & Extensions : Clavier mécanique sans fil, extension modem, joystick, lecteur de K7 officiel."
+      "description": "Périphériques & Extensions : Clavier mécanique sans fil, extension modem, joystick, lecteur de K7 officiel.",
+      "images": [
+        "image/C4EDD0E0-8AAD-4857-8635-6D3916A396DB.webp",
+        "image/IMG_5635.webp"
+      ]
     },
     {
       "categorie": "ordi",
