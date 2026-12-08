@@ -53,7 +53,7 @@
     },
     {
       "categorie": "ordi",
-      "nom": "THOMSON TO7/70",
+      "nom": "THOMSON TO7/70 (mecanique)",
       "description": "Périphériques & Extensions : Lecteur K7 TO7, extensions musique et jeux, RS232 et incrustation vidéo."
     },
     {
@@ -255,6 +255,16 @@
       "categorie": "ordi",
       "nom": "LASER 500",
       "description": "LASER 500"
+    },
+    {
+      "categorie": "ordi",
+      "nom": "THOMSON MO5 (mecanique)",
+      "description": "THOMSON MO5 (mecanique)\nPériphériques & Extensions : Lecteur K7 MO5, extension mémoire 64K, extension musique et jeux, extension RS232, extension incrustation vidéo."
+    },
+    {
+      "categorie": "ordi",
+      "nom": "THOMSON MO5 (gomme)",
+      "description": "THOMSON MO5 (gomme)\nPériphériques & Extensions : Lecteur K7 MO5, extension mémoire 64K, extension musique et jeux, extension RS232, extension incrustation vidéo."
     }
   ]
 }
