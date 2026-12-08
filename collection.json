@@ -240,6 +240,21 @@
       "categorie": "ordi",
       "nom": "APRICOT PORTABLE ",
       "description": "⚠️ Clavier sans fil manquant ! ⚠️\n\nJe suis à la recherche du clavier sans fil"
+    },
+    {
+      "categorie": "ordi",
+      "nom": "LASER 200",
+      "description": "LASER 200"
+    },
+    {
+      "categorie": "ordi",
+      "nom": "LASER 310",
+      "description": "LASER 310"
+    },
+    {
+      "categorie": "ordi",
+      "nom": "LASER 500",
+      "description": "LASER 500"
     }
   ]
 }
