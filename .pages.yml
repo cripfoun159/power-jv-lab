@@ -1,0 +1,41 @@
+media:
+  input: image
+  output: image
+
+content:
+  - name: collection
+    label: Ma Collection
+    type: file
+    path: collection.json
+    fields:
+      - name: items
+        label: Machines
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nom} ({categorie})"
+        fields:
+          - name: categorie
+            label: Catégorie
+            type: select
+            required: true
+            default: ordi
+            options:
+              values:
+                - value: ordi
+                  label: Collection Ordi
+                - value: console
+                  label: Collection Consoles
+          - name: nom
+            label: Nom de la machine
+            type: string
+            required: true
+          - name: description
+            label: Description et périphériques
+            type: text
+          - name: images
+            label: Photos
+            type: image
+            options:
+              multiple: true
