@@ -3,6 +3,40 @@ media:
   output: image
 
 content:
+  - name: articles
+    label: Projets & News
+    type: collection
+    path: articles
+    view:
+      fields: [title, category, date]
+    fields:
+      - name: title
+        label: Titre du projet ou de la news
+        type: string
+        required: true
+      - name: category
+        label: Catégorie
+        type: select
+        required: true
+        options:
+          values:
+            - value: news
+              label: News
+            - value: en-cours
+              label: Projets en cours
+            - value: termine
+              label: Projets terminés
+      - name: date
+        label: Date
+        type: date
+      - name: summary
+        label: Résumé affiché sur la carte
+        type: text
+        required: true
+      - name: body
+        label: Contenu de l'article
+        type: rich-text
+
   - name: collection
     label: Ma Collection
     type: file
