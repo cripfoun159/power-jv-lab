@@ -13,12 +13,12 @@ summary: >-
   directe sur le bus cartouche et embarque un menu de sélection 100 % natif
   affichable directement sur téléviseur CRT
 ---
-**cartouche multi-jeux RP2040 pour la Super Cassette Vision**
+**cartouche multi-jeux RP2040 pour la Super Cassette Vision** 
 
 La Super Pico Vision est une cartouche flash multi-jeux conçue sur mesure pour la Yeno / Epoch Super Cassette Vision (SCV), la console 8 bits japonaise sortie en 1984. Basée sur un microcontrôleur RP2040 doté de 16 Mo de mémoire Flash, elle remplace les anciennes puces ROM masquées par une émulation directe sur le bus cartouche et embarque un menu de sélection 100 % natif affichable directement sur téléviseur CRT  
-  
+
 Sur la Super Cassette Vision, le processeur principal (**NEC uPD7801G**) et le processeur vidéo (**EPOCH TV-1**) résident dans la console ; la cartouche contient uniquement la mémoire ROM du jeu (et parfois une logique de pagination ou de RAM additionnelle). La Super Pico Vision exploite la rapidité du **RP2040** pour émuler cette mémoire en temps réel directement sur le bus matériel  
-  
+
 La **Super Pico Vision** s'intègre dans le boîtier d'une cartouche d'origine, avec une découpe à prévoir pour le port USB-C. Sur mon premier prototype, le Pico était orienté vers le haut, mais il dépassait de la cartouche d'un demi-millimètre ; j'ai donc changé son orientation. L'ouverture à réaliser se situera ainsi à droite ou à gauche selon la version du Pico utilisée *(PS : la coque utilisée provient d'une cartouche dont la ROM était hors service)*.
 
 Un modèle 3D de la coque d'origine est disponible ici, déjà pourvu de l'ouverture USB-C et du logo — imprimable en deux couleurs si vous disposez d'un système multicolore sur votre imprimante 3D.
@@ -32,7 +32,7 @@ La **Super Pico Vision** existe en deux versions : l'une pour le **Purple RP2040
 ## Les formats de cartouche pris en charge
 
 La Super Cassette Vision a connu plusieurs formats de cartouche selon les jeux ; la Super Pico Vision sait reproduire chacun d'eux :  
-  
+
 Type de cartouche Mémoire de programme (ROM) Mémoire vive supplémentaire (RAM) Exemples  
 
 |  | Type de cartouche | Mémoire de programme (ROM) | Mémoire vive supplémentaire (RAM) | Exemples |
@@ -56,7 +56,7 @@ L'une des particularités de la cartouche est de pouvoir ajouter des sauvegardes
 
   ![](image/f5e20075-b57f-4d62-85c8-33af1a5a5dd0.png)
   ![](image/155b65e0-2864-4ccd-9fa4-b2a2bf367375.png)
-- **Touche 3 :** lance un test matériel complet de la console (puces, RAM, ROM) pour s'assurer que tout fonctionne correctement.  
+- **Touche 3 :** lance un test matériel complet de la console (puces, RAM, ROM) pour s'assurer que tout fonctionne correctement.
 
 Le projet est disponible sur **GitHub** et sur **PCBWay** (*Shared Projects*).
 
